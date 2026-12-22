@@ -8,7 +8,7 @@ RUN CGO_ENABLED=1 GOOS=linux go build \
 	-ldflags="-linkmode external -extldflags -static" \
 	-o /go/bin/bioject
 
-FROM alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 ENV ZIPKIN_ENDPOINT ""
 ENV DATA_PATH "/data"
 ENV CONFIG_PATH "/config"
